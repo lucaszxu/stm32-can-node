@@ -1,0 +1,19 @@
+# Altium history and logs
+History/
+Project Logs for */
+__Previews/
+
+# Altium preview and cache files
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPcbStructure
+*.Lock
+*.$$$
+
+# Generated outputs (remove this line if you want Gerbers/BOM in the repo)
+Project Outputs for */
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
